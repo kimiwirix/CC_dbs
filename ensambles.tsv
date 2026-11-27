@@ -1,321 +1,321 @@
 community	strain	community_label	timepoint	rel_abd	presence	real_name	contamination
-1	C1	CH111	CC0001	0	0.170289792907023	1	Bacillus thuringiensis	Bacillus thuringiensis
+1	C1	CH111	CC0001	0	0.0625471868435933	1	Bacillus thuringiensis	Bacillus thuringiensis
 2	C1	CH149a	CC0001	0	0	0	Micrococcus luteus	Micrococcus luteus
-3	C1	CH154a	CC0001	0	0.223101075785392	1	Staphylococcus shinii	Staphylococcus shinii
-4	C1	CH161d	CC0001	0	1.71576617538562e-05	0	Bacillus infantis	Contamination
-5	C1	CH23	CC0001	0	0.0801091227287545	1	Bacillus altitudinis	Bacillus altitudinis
-6	C1	CH29	CC0001	0	0.232297582485459	1	Corynebacterium sp.	Corynebacterium sp.
+3	C1	CH154a	CC0001	0	0.137602566826632	1	Staphylococcus shinii	Staphylococcus shinii
+4	C1	CH161d	CC0001	0	6.12026538890068e-06	0	Bacillus infantis	Contamination
+5	C1	CH23	CC0001	0	0.108937350749608	1	Bacillus altitudinis	Bacillus altitudinis
+6	C1	CH29	CC0001	0	0.515857982560989	1	Corynebacterium sp.	Corynebacterium sp.
 7	C1	CH447	CC0001	0	0	0	Priestia megaterium	Priestia megaterium
 8	C1	CH450	CC0001	0	0	0	Metabacillus indicus	Metabacillus indicus
 9	C1	CH90	CC0001	0	0	0	Bacillus atrophaeus	Bacillus atrophaeus
-10	C1	CH99b	CC0001	0	0.294185268431618	1	Staphylococcus arlettae	Staphylococcus arlettae
-11	C10	CH111	CC0010	0	0.242928123206049	1	Bacillus thuringiensis	Bacillus thuringiensis
+10	C1	CH99b	CC0001	0	0.175048792753788	1	Staphylococcus arlettae	Staphylococcus arlettae
+11	C10	CH111	CC0010	0	0.0954538924196174	1	Bacillus thuringiensis	Bacillus thuringiensis
 12	C10	CH149a	CC0010	0	0	0	Micrococcus luteus	Micrococcus luteus
 13	C10	CH154a	CC0010	0	0	0	Staphylococcus shinii	Staphylococcus shinii
-14	C10	CH161d	CC0010	0	9.89765821406655e-05	0	Bacillus infantis	Contamination
+14	C10	CH161d	CC0010	0	3.77695046525098e-05	0	Bacillus infantis	Contamination
 15	C10	CH23	CC0010	0	0	0	Bacillus altitudinis	Bacillus altitudinis
-16	C10	CH29	CC0010	0	0.248530197755211	1	Corynebacterium sp.	Corynebacterium sp.
+16	C10	CH29	CC0010	0	0.590420345177959	1	Corynebacterium sp.	Corynebacterium sp.
 17	C10	CH447	CC0010	0	0	0	Priestia megaterium	Priestia megaterium
-18	C10	CH450	CC0010	0	0.153512678900172	1	Metabacillus indicus	Metabacillus indicus
-19	C10	CH90	CC0010	0	0.135439555001287	1	Bacillus atrophaeus	Bacillus atrophaeus
-20	C10	CH99b	CC0010	0	0.21949046855514	1	Staphylococcus arlettae	Staphylococcus arlettae
+18	C10	CH450	CC0010	0	0.0811942735150299	1	Metabacillus indicus	Metabacillus indicus
+19	C10	CH90	CC0010	0	0.0931763024140438	1	Bacillus atrophaeus	Bacillus atrophaeus
+20	C10	CH99b	CC0010	0	0.139717416968697	1	Staphylococcus arlettae	Staphylococcus arlettae
 21	C11	CH111	CC0011	0	0	0	Bacillus thuringiensis	Bacillus thuringiensis
 22	C11	CH149a	CC0011	0	0	0	Micrococcus luteus	Micrococcus luteus
-23	C11	CH154a	CC0011	0	0.160373686259245	1	Staphylococcus shinii	Staphylococcus shinii
-24	C11	CH161d	CC0011	0	0.327550093606925	1	Bacillus infantis	Bacillus infantis
-25	C11	CH23	CC0011	0	0.129307308754565	1	Bacillus altitudinis	Bacillus altitudinis
-26	C11	CH29	CC0011	0	0.229235018257984	1	Corynebacterium sp.	Corynebacterium sp.
-27	C11	CH447	CC0011	0	0.141985949693229	1	Priestia megaterium	Priestia megaterium
-28	C11	CH450	CC0011	0	0.0115294074032883	0	Metabacillus indicus	Contamination
+23	C11	CH154a	CC0011	0	0.102150196681248	1	Staphylococcus shinii	Staphylococcus shinii
+24	C11	CH161d	CC0011	0	0.120662162688729	1	Bacillus infantis	Bacillus infantis
+25	C11	CH23	CC0011	0	0.181593011574883	1	Bacillus altitudinis	Bacillus altitudinis
+26	C11	CH29	CC0011	0	0.525711710883161	1	Corynebacterium sp.	Corynebacterium sp.
+27	C11	CH447	CC0011	0	0.0639848173764902	1	Priestia megaterium	Priestia megaterium
+28	C11	CH450	CC0011	0	0.00588671047289571	0	Metabacillus indicus	Contamination
 29	C11	CH90	CC0011	0	0	0	Bacillus atrophaeus	Bacillus atrophaeus
-30	C11	CH99b	CC0011	0	1.85360247641291e-05	0	Staphylococcus arlettae	Contamination
+30	C11	CH99b	CC0011	0	1.13903225938513e-05	0	Staphylococcus arlettae	Contamination
 31	C12	CH111	CC0012	0	0	0	Bacillus thuringiensis	Bacillus thuringiensis
-32	C12	CH149a	CC0012	0	0.170197413458158	1	Micrococcus luteus	Micrococcus luteus
-33	C12	CH154a	CC0012	0	0.274713685729616	1	Staphylococcus shinii	Staphylococcus shinii
+32	C12	CH149a	CC0012	0	0.248383468376328	1	Micrococcus luteus	Micrococcus luteus
+33	C12	CH154a	CC0012	0	0.227569794796824	1	Staphylococcus shinii	Staphylococcus shinii
 34	C12	CH161d	CC0012	0	0	0	Bacillus infantis	Bacillus infantis
-35	C12	CH23	CC0012	0	0.106736479860867	1	Bacillus altitudinis	Bacillus altitudinis
+35	C12	CH23	CC0012	0	0.194947271337942	1	Bacillus altitudinis	Bacillus altitudinis
 36	C12	CH29	CC0012	0	0	0	Corynebacterium sp.	Corynebacterium sp.
-37	C12	CH447	CC0012	0	0.137116320375955	1	Priestia megaterium	Priestia megaterium
+37	C12	CH447	CC0012	0	0.0803616677299554	1	Priestia megaterium	Priestia megaterium
 38	C12	CH450	CC0012	0	0	0	Metabacillus indicus	Metabacillus indicus
-39	C12	CH90	CC0012	0	3.70034598234935e-05	0	Bacillus atrophaeus	Contamination
-40	C12	CH99b	CC0012	0	0.31119909711558	1	Staphylococcus arlettae	Staphylococcus arlettae
+39	C12	CH90	CC0012	0	3.19606095800105e-05	0	Bacillus atrophaeus	Contamination
+40	C12	CH99b	CC0012	0	0.24870583714937	1	Staphylococcus arlettae	Staphylococcus arlettae
 41	C13	CH111	CC0013	0	0	0	Bacillus thuringiensis	Bacillus thuringiensis
 42	C13	CH149a	CC0013	0	0	0	Micrococcus luteus	Micrococcus luteus
-43	C13	CH154a	CC0013	0	0.247525099434058	1	Staphylococcus shinii	Staphylococcus shinii
+43	C13	CH154a	CC0013	0	0.156159934887582	1	Staphylococcus shinii	Staphylococcus shinii
 44	C13	CH161d	CC0013	0	0	0	Bacillus infantis	Bacillus infantis
 45	C13	CH23	CC0013	0	0	0	Bacillus altitudinis	Bacillus altitudinis
-46	C13	CH29	CC0013	0	0.241637902335605	1	Corynebacterium sp.	Corynebacterium sp.
-47	C13	CH447	CC0013	0	0.128747393688785	1	Priestia megaterium	Priestia megaterium
+46	C13	CH29	CC0013	0	0.548878256681532	1	Corynebacterium sp.	Corynebacterium sp.
+47	C13	CH447	CC0013	0	0.0574664395560687	1	Priestia megaterium	Priestia megaterium
 48	C13	CH450	CC0013	0	0	0	Metabacillus indicus	Metabacillus indicus
-49	C13	CH90	CC0013	0	0.100485343332224	1	Bacillus atrophaeus	Bacillus atrophaeus
-50	C13	CH99b	CC0013	0	0.281604261209328	1	Staphylococcus arlettae	Staphylococcus arlettae
-51	C14	CH111	CC0014	0	0.178723732705555	1	Bacillus thuringiensis	Bacillus thuringiensis
-52	C14	CH149a	CC0014	0	0.175887154352315	1	Micrococcus luteus	Micrococcus luteus
-53	C14	CH154a	CC0014	0	0.188545626459294	1	Staphylococcus shinii	Staphylococcus shinii
-54	C14	CH161d	CC0014	0	0.315709241070567	1	Bacillus infantis	Bacillus infantis
-55	C14	CH23	CC0014	0	0.130366825540783	1	Bacillus altitudinis	Bacillus altitudinis
+49	C13	CH90	CC0013	0	0.0660984835022791	1	Bacillus atrophaeus	Bacillus atrophaeus
+50	C13	CH99b	CC0013	0	0.171396885372539	1	Staphylococcus arlettae	Staphylococcus arlettae
+51	C14	CH111	CC0014	0	0.098231234690421	1	Bacillus thuringiensis	Bacillus thuringiensis
+52	C14	CH149a	CC0014	0	0.285984578799069	1	Micrococcus luteus	Micrococcus luteus
+53	C14	CH154a	CC0014	0	0.174016146103493	1	Staphylococcus shinii	Staphylococcus shinii
+54	C14	CH161d	CC0014	0	0.16851852896159	1	Bacillus infantis	Bacillus infantis
+55	C14	CH23	CC0014	0	0.265283437616014	1	Bacillus altitudinis	Bacillus altitudinis
 56	C14	CH29	CC0014	0	0	0	Corynebacterium sp.	Corynebacterium sp.
 57	C14	CH447	CC0014	0	0	0	Priestia megaterium	Priestia megaterium
-58	C14	CH450	CC0014	0	0.0107674198714856	0	Metabacillus indicus	Contamination
+58	C14	CH450	CC0014	0	0.00796607382941298	0	Metabacillus indicus	Contamination
 59	C14	CH90	CC0014	0	0	0	Bacillus atrophaeus	Bacillus atrophaeus
 60	C14	CH99b	CC0014	0	0	0	Staphylococcus arlettae	Staphylococcus arlettae
-61	C15	CH111	CC0015	0	0.230576306407983	1	Bacillus thuringiensis	Bacillus thuringiensis
+61	C15	CH111	CC0015	0	0.100927327371745	1	Bacillus thuringiensis	Bacillus thuringiensis
 62	C15	CH149a	CC0015	0	0	0	Micrococcus luteus	Micrococcus luteus
-63	C15	CH154a	CC0015	0	0.141738772146683	1	Staphylococcus shinii	Staphylococcus shinii
-64	C15	CH161d	CC0015	0	0.293760412747891	1	Bacillus infantis	Bacillus infantis
+63	C15	CH154a	CC0015	0	0.104180987103083	1	Staphylococcus shinii	Staphylococcus shinii
+64	C15	CH161d	CC0015	0	0.124876395160984	1	Bacillus infantis	Bacillus infantis
 65	C15	CH23	CC0015	0	0	0	Bacillus altitudinis	Bacillus altitudinis
-66	C15	CH29	CC0015	0	0.220508410813135	1	Corynebacterium sp.	Corynebacterium sp.
+66	C15	CH29	CC0015	0	0.583560053585494	1	Corynebacterium sp.	Corynebacterium sp.
 67	C15	CH447	CC0015	0	0	0	Priestia megaterium	Priestia megaterium
-68	C15	CH450	CC0015	0	0.00261550312606367	0	Metabacillus indicus	Contamination
-69	C15	CH90	CC0015	0	0.110800594758245	1	Bacillus atrophaeus	Bacillus atrophaeus
+68	C15	CH450	CC0015	0	0.00154104258620743	0	Metabacillus indicus	Contamination
+69	C15	CH90	CC0015	0	0.0849141941924861	1	Bacillus atrophaeus	Bacillus atrophaeus
 70	C15	CH99b	CC0015	0	0	0	Staphylococcus arlettae	Staphylococcus arlettae
-71	C16	CH111	CC0016	0	0.223757755548722	1	Bacillus thuringiensis	Bacillus thuringiensis
-72	C16	CH149a	CC0016	0	0.187290848904727	1	Micrococcus luteus	Micrococcus luteus
-73	C16	CH154a	CC0016	0	0.223884376752347	1	Staphylococcus shinii	Staphylococcus shinii
+71	C16	CH111	CC0016	0	0.127269403501679	1	Bacillus thuringiensis	Bacillus thuringiensis
+72	C16	CH149a	CC0016	0	0.315140039922703	1	Micrococcus luteus	Micrococcus luteus
+73	C16	CH154a	CC0016	0	0.213833333675449	1	Staphylococcus shinii	Staphylococcus shinii
 74	C16	CH161d	CC0016	0	0	0	Bacillus infantis	Bacillus infantis
 75	C16	CH23	CC0016	0	0	0	Bacillus altitudinis	Bacillus altitudinis
 76	C16	CH29	CC0016	0	0	0	Corynebacterium sp.	Corynebacterium sp.
 77	C16	CH447	CC0016	0	0	0	Priestia megaterium	Priestia megaterium
 78	C16	CH450	CC0016	0	0	0	Metabacillus indicus	Metabacillus indicus
-79	C16	CH90	CC0016	0	0.0990720474648626	1	Bacillus atrophaeus	Bacillus atrophaeus
-80	C16	CH99b	CC0016	0	0.265994971329342	1	Staphylococcus arlettae	Staphylococcus arlettae
+79	C16	CH90	CC0016	0	0.0986600101803648	1	Bacillus atrophaeus	Bacillus atrophaeus
+80	C16	CH99b	CC0016	0	0.245097212719804	1	Staphylococcus arlettae	Staphylococcus arlettae
 81	C17	CH111	CC0017	0	0	0	Bacillus thuringiensis	Bacillus thuringiensis
 82	C17	CH149a	CC0017	0	0	0	Micrococcus luteus	Micrococcus luteus
 83	C17	CH154a	CC0017	0	0	0	Staphylococcus shinii	Staphylococcus shinii
-84	C17	CH161d	CC0017	0	0.322436058638186	1	Bacillus infantis	Bacillus infantis
-85	C17	CH23	CC0017	0	0.147394269315543	1	Bacillus altitudinis	Bacillus altitudinis
-86	C17	CH29	CC0017	0	0.186446946051094	1	Corynebacterium sp.	Corynebacterium sp.
-87	C17	CH447	CC0017	0	0.142172453070221	1	Priestia megaterium	Priestia megaterium
-88	C17	CH450	CC0017	0	0.201535480244375	1	Metabacillus indicus	Metabacillus indicus
-89	C17	CH90	CC0017	0	1.47926805816482e-05	0	Bacillus atrophaeus	Contamination
+84	C17	CH161d	CC0017	0	0.129059763989076	1	Bacillus infantis	Bacillus infantis
+85	C17	CH23	CC0017	0	0.224910920071984	1	Bacillus altitudinis	Bacillus altitudinis
+86	C17	CH29	CC0017	0	0.464596409787138	1	Corynebacterium sp.	Corynebacterium sp.
+87	C17	CH447	CC0017	0	0.0696146920774308	1	Priestia megaterium	Priestia megaterium
+88	C17	CH450	CC0017	0	0.111807539630455	1	Metabacillus indicus	Metabacillus indicus
+89	C17	CH90	CC0017	0	1.06744439169066e-05	0	Bacillus atrophaeus	Contamination
 90	C17	CH99b	CC0017	0	0	0	Staphylococcus arlettae	Staphylococcus arlettae
 91	C18	CH111	CC0018	0	0	0	Bacillus thuringiensis	Bacillus thuringiensis
-92	C18	CH149a	CC0018	0	0.0499099718788565	1	Micrococcus luteus	Micrococcus luteus
-93	C18	CH154a	CC0018	0	2.02310384592041e-05	0	Staphylococcus shinii	Contamination
-94	C18	CH161d	CC0018	0	0.000161848307673633	0	Bacillus infantis	Contamination
-95	C18	CH23	CC0018	0	0.208096461591373	1	Bacillus altitudinis	Bacillus altitudinis
+92	C18	CH149a	CC0018	0	0.0750491103625033	1	Micrococcus luteus	Micrococcus luteus
+93	C18	CH154a	CC0018	0	1.72679582379294e-05	0	Staphylococcus shinii	Contamination
+94	C18	CH161d	CC0018	0	7.98947530111341e-05	0	Bacillus infantis	Contamination
+95	C18	CH23	CC0018	0	0.391613335631145	1	Bacillus altitudinis	Bacillus altitudinis
 96	C18	CH29	CC0018	0	0	0	Corynebacterium sp.	Corynebacterium sp.
-97	C18	CH447	CC0018	0	0.191587934208663	1	Priestia megaterium	Priestia megaterium
-98	C18	CH450	CC0018	0	0.255194319124401	1	Metabacillus indicus	Metabacillus indicus
+97	C18	CH447	CC0018	0	0.115695492023298	1	Priestia megaterium	Priestia megaterium
+98	C18	CH450	CC0018	0	0.174603687555673	1	Metabacillus indicus	Metabacillus indicus
 99	C18	CH90	CC0018	0	0	0	Bacillus atrophaeus	Bacillus atrophaeus
-100	C18	CH99b	CC0018	0	0.295029233850574	1	Staphylococcus arlettae	Staphylococcus arlettae
+100	C18	CH99b	CC0018	0	0.242941211716132	1	Staphylococcus arlettae	Staphylococcus arlettae
 101	C19	CH111	CC0019	0	0	0	Bacillus thuringiensis	Bacillus thuringiensis
 102	C19	CH149a	CC0019	0	0	0	Micrococcus luteus	Micrococcus luteus
-103	C19	CH154a	CC0019	0	3.36768370714622e-05	0	Staphylococcus shinii	Contamination
-104	C19	CH161d	CC0019	0	6.73536741429245e-05	0	Bacillus infantis	Contamination
+103	C19	CH154a	CC0019	0	2.14327800077316e-05	0	Staphylococcus shinii	Contamination
+104	C19	CH161d	CC0019	0	2.47910992351494e-05	0	Bacillus infantis	Contamination
 105	C19	CH23	CC0019	0	0	0	Bacillus altitudinis	Bacillus altitudinis
-106	C19	CH29	CC0019	0	0.252239509665252	1	Corynebacterium sp.	Corynebacterium sp.
-107	C19	CH447	CC0019	0	0.14428840843268	1	Priestia megaterium	Priestia megaterium
-108	C19	CH450	CC0019	0	0.192092678655621	1	Metabacillus indicus	Metabacillus indicus
-109	C19	CH90	CC0019	0	0.130615612581666	1	Bacillus atrophaeus	Bacillus atrophaeus
-110	C19	CH99b	CC0019	0	0.280662760153566	1	Staphylococcus arlettae	Staphylococcus arlettae
-111	C2	CH111	CC0002	0	0.190902335799438	1	Bacillus thuringiensis	Bacillus thuringiensis
+106	C19	CH29	CC0019	0	0.577990790190527	1	Corynebacterium sp.	Corynebacterium sp.
+107	C19	CH447	CC0019	0	0.0649686918251348	1	Priestia megaterium	Priestia megaterium
+108	C19	CH450	CC0019	0	0.0979980915956768	1	Metabacillus indicus	Metabacillus indicus
+109	C19	CH90	CC0019	0	0.0866723758029541	1	Bacillus atrophaeus	Bacillus atrophaeus
+110	C19	CH99b	CC0019	0	0.172323826706464	1	Staphylococcus arlettae	Staphylococcus arlettae
+111	C2	CH111	CC0002	0	0.0687312773441391	1	Bacillus thuringiensis	Bacillus thuringiensis
 112	C2	CH149a	CC0002	0	0	0	Micrococcus luteus	Micrococcus luteus
 113	C2	CH154a	CC0002	0	0	0	Staphylococcus shinii	Staphylococcus shinii
-114	C2	CH161d	CC0002	0	0.000209995800083998	0	Bacillus infantis	Contamination
-115	C2	CH23	CC0002	0	0.141553322779698	1	Bacillus altitudinis	Bacillus altitudinis
-116	C2	CH29	CC0002	0	0.23262688592382	1	Corynebacterium sp.	Corynebacterium sp.
+114	C2	CH161d	CC0002	0	7.34254759680865e-05	0	Bacillus infantis	Contamination
+115	C2	CH23	CC0002	0	0.188685666727102	1	Bacillus altitudinis	Bacillus altitudinis
+116	C2	CH29	CC0002	0	0.506371647693913	1	Corynebacterium sp.	Corynebacterium sp.
 117	C2	CH447	CC0002	0	0	0	Priestia megaterium	Priestia megaterium
-118	C2	CH450	CC0002	0	0.176509546732142	1	Metabacillus indicus	Metabacillus indicus
+118	C2	CH450	CC0002	0	0.0855414631944493	1	Metabacillus indicus	Metabacillus indicus
 119	C2	CH90	CC0002	0	0	0	Bacillus atrophaeus	Bacillus atrophaeus
-120	C2	CH99b	CC0002	0	0.258197912964818	1	Staphylococcus arlettae	Staphylococcus arlettae
-121	C20	CH111	CC0020	0	0.181116914423463	1	Bacillus thuringiensis	Bacillus thuringiensis
-122	C20	CH149a	CC0020	0	0.171844114102049	1	Micrococcus luteus	Micrococcus luteus
+120	C2	CH99b	CC0002	0	0.150596519564429	1	Staphylococcus arlettae	Staphylococcus arlettae
+121	C20	CH111	CC0020	0	0.103065865935711	1	Bacillus thuringiensis	Bacillus thuringiensis
+122	C20	CH149a	CC0020	0	0.28928880220012	1	Micrococcus luteus	Micrococcus luteus
 123	C20	CH154a	CC0020	0	0	0	Staphylococcus shinii	Staphylococcus shinii
-124	C20	CH161d	CC0020	0	0.30598633989554	1	Bacillus infantis	Bacillus infantis
-125	C20	CH23	CC0020	0	0.132229811169144	1	Bacillus altitudinis	Bacillus altitudinis
+124	C20	CH161d	CC0020	0	0.169102828955335	1	Bacillus infantis	Bacillus infantis
+125	C20	CH23	CC0020	0	0.278587029738962	1	Bacillus altitudinis	Bacillus altitudinis
 126	C20	CH29	CC0020	0	0	0	Corynebacterium sp.	Corynebacterium sp.
 127	C20	CH447	CC0020	0	0	0	Priestia megaterium	Priestia megaterium
-128	C20	CH450	CC0020	0	0.208822820409803	1	Metabacillus indicus	Metabacillus indicus
+128	C20	CH450	CC0020	0	0.159955473169872	1	Metabacillus indicus	Metabacillus indicus
 129	C20	CH90	CC0020	0	0	0	Bacillus atrophaeus	Bacillus atrophaeus
 130	C20	CH99b	CC0020	0	0	0	Staphylococcus arlettae	Staphylococcus arlettae
-131	C21	CH111	CC0021	0	0.141482432662407	1	Bacillus thuringiensis	Bacillus thuringiensis
+131	C21	CH111	CC0021	0	0.0696425021016646	1	Bacillus thuringiensis	Bacillus thuringiensis
 132	C21	CH149a	CC0021	0	0	0	Micrococcus luteus	Micrococcus luteus
 133	C21	CH154a	CC0021	0	0	0	Staphylococcus shinii	Staphylococcus shinii
-134	C21	CH161d	CC0021	0	0.341367947151013	1	Bacillus infantis	Bacillus infantis
+134	C21	CH161d	CC0021	0	0.16318775828353	1	Bacillus infantis	Bacillus infantis
 135	C21	CH23	CC0021	0	0	0	Bacillus altitudinis	Bacillus altitudinis
-136	C21	CH29	CC0021	0	0.17199127434751	1	Corynebacterium sp.	Corynebacterium sp.
+136	C21	CH29	CC0021	0	0.51185218666433	1	Corynebacterium sp.	Corynebacterium sp.
 137	C21	CH447	CC0021	0	0	0	Priestia megaterium	Priestia megaterium
-138	C21	CH450	CC0021	0	0.211535188823739	1	Metabacillus indicus	Metabacillus indicus
-139	C21	CH90	CC0021	0	0.133623157015332	1	Bacillus atrophaeus	Bacillus atrophaeus
+138	C21	CH450	CC0021	0	0.140158606829136	1	Metabacillus indicus	Metabacillus indicus
+139	C21	CH90	CC0021	0	0.115158946121339	1	Bacillus atrophaeus	Bacillus atrophaeus
 140	C21	CH99b	CC0021	0	0	0	Staphylococcus arlettae	Staphylococcus arlettae
-141	C22	CH111	CC0022	0	0.212497756148154	1	Bacillus thuringiensis	Bacillus thuringiensis
-142	C22	CH149a	CC0022	0	0.219119612262401	1	Micrococcus luteus	Micrococcus luteus
+141	C22	CH111	CC0022	0	0.121863704153775	1	Bacillus thuringiensis	Bacillus thuringiensis
+142	C22	CH149a	CC0022	0	0.371742652159697	1	Micrococcus luteus	Micrococcus luteus
 143	C22	CH154a	CC0022	0	0	0	Staphylococcus shinii	Staphylococcus shinii
-144	C22	CH161d	CC0022	0	7.97813989668309e-05	0	Bacillus infantis	Contamination
+144	C22	CH161d	CC0022	0	4.44339234227049e-05	0	Bacillus infantis	Contamination
 145	C22	CH23	CC0022	0	0	0	Bacillus altitudinis	Bacillus altitudinis
 146	C22	CH29	CC0022	0	0	0	Corynebacterium sp.	Corynebacterium sp.
-147	C22	CH447	CC0022	0	1.99453497417077e-05	0	Priestia megaterium	Contamination
-148	C22	CH450	CC0022	0	0.200530546303129	1	Metabacillus indicus	Metabacillus indicus
-149	C22	CH90	CC0022	0	0.131659253645013	1	Bacillus atrophaeus	Bacillus atrophaeus
-150	C22	CH99b	CC0022	0	0.236093104892594	1	Staphylococcus arlettae	Staphylococcus arlettae
+147	C22	CH447	CC0022	0	1.35891676868712e-05	0	Priestia megaterium	Contamination
+148	C22	CH450	CC0022	0	0.154798185325502	1	Metabacillus indicus	Metabacillus indicus
+149	C22	CH90	CC0022	0	0.132195149727176	1	Bacillus atrophaeus	Bacillus atrophaeus
+150	C22	CH99b	CC0022	0	0.219342285542741	1	Staphylococcus arlettae	Staphylococcus arlettae
 151	C23	CH111	CC0023	0	0	0	Bacillus thuringiensis	Bacillus thuringiensis
-152	C23	CH149a	CC0023	0	0.0831561835688383	1	Micrococcus luteus	Micrococcus luteus
-153	C23	CH154a	CC0023	0	0.217477387353591	1	Staphylococcus shinii	Staphylococcus shinii
-154	C23	CH161d	CC0023	0	0.367887957984244	1	Bacillus infantis	Bacillus infantis
-155	C23	CH23	CC0023	0	0.150806552457171	1	Bacillus altitudinis	Bacillus altitudinis
+152	C23	CH149a	CC0023	0	0.141066528562751	1	Micrococcus luteus	Micrococcus luteus
+153	C23	CH154a	CC0023	0	0.209415164619029	1	Staphylococcus shinii	Staphylococcus shinii
+154	C23	CH161d	CC0023	0	0.204878730659515	1	Bacillus infantis	Bacillus infantis
+155	C23	CH23	CC0023	0	0.320172623863995	1	Bacillus altitudinis	Bacillus altitudinis
 156	C23	CH29	CC0023	0	0	0	Corynebacterium sp.	Corynebacterium sp.
-157	C23	CH447	CC0023	0	0.165437038889584	1	Priestia megaterium	Priestia megaterium
-158	C23	CH450	CC0023	0	0.0152348797465716	0	Metabacillus indicus	Contamination
+157	C23	CH447	CC0023	0	0.112707349673635	1	Priestia megaterium	Priestia megaterium
+158	C23	CH450	CC0023	0	0.0117596026210743	0	Metabacillus indicus	Contamination
 159	C23	CH90	CC0023	0	0	0	Bacillus atrophaeus	Bacillus atrophaeus
 160	C23	CH99b	CC0023	0	0	0	Staphylococcus arlettae	Staphylococcus arlettae
 161	C24	CH111	CC0024	0	0	0	Bacillus thuringiensis	Bacillus thuringiensis
 162	C24	CH149a	CC0024	0	0	0	Micrococcus luteus	Micrococcus luteus
-163	C24	CH154a	CC0024	0	0.170448235586957	1	Staphylococcus shinii	Staphylococcus shinii
-164	C24	CH161d	CC0024	0	0.325195779960557	1	Bacillus infantis	Bacillus infantis
+163	C24	CH154a	CC0024	0	0.119954935005745	1	Staphylococcus shinii	Staphylococcus shinii
+164	C24	CH161d	CC0024	0	0.132360315235282	1	Bacillus infantis	Bacillus infantis
 165	C24	CH23	CC0024	0	0	0	Bacillus altitudinis	Bacillus altitudinis
-166	C24	CH29	CC0024	0	0.22869397055163	1	Corynebacterium sp.	Corynebacterium sp.
-167	C24	CH447	CC0024	0	0.141727458977157	1	Priestia megaterium	Priestia megaterium
-168	C24	CH450	CC0024	0	0.00379114251249354	0	Metabacillus indicus	Contamination
-169	C24	CH90	CC0024	0	0.130124265226798	1	Bacillus atrophaeus	Bacillus atrophaeus
-170	C24	CH99b	CC0024	0	1.9147184406533e-05	0	Staphylococcus arlettae	Contamination
+166	C24	CH29	CC0024	0	0.579483292366561	1	Corynebacterium sp.	Corynebacterium sp.
+167	C24	CH447	CC0024	0	0.0705675564411759	1	Priestia megaterium	Priestia megaterium
+168	C24	CH450	CC0024	0	0.00213872681877483	0	Metabacillus indicus	Contamination
+169	C24	CH90	CC0024	0	0.0954821741173345	1	Bacillus atrophaeus	Bacillus atrophaeus
+170	C24	CH99b	CC0024	0	1.300001512676e-05	0	Staphylococcus arlettae	Contamination
 171	C25	CH111	CC0025	0	0	0	Bacillus thuringiensis	Bacillus thuringiensis
-172	C25	CH149a	CC0025	0	0.225862836077036	1	Micrococcus luteus	Micrococcus luteus
-173	C25	CH154a	CC0025	0	0.245773215534227	1	Staphylococcus shinii	Staphylococcus shinii
+172	C25	CH149a	CC0025	0	0.353253295798847	1	Micrococcus luteus	Micrococcus luteus
+173	C25	CH154a	CC0025	0	0.218192886446725	1	Staphylococcus shinii	Staphylococcus shinii
 174	C25	CH161d	CC0025	0	0	0	Bacillus infantis	Bacillus infantis
 175	C25	CH23	CC0025	0	0	0	Bacillus altitudinis	Bacillus altitudinis
 176	C25	CH29	CC0025	0	0	0	Corynebacterium sp.	Corynebacterium sp.
-177	C25	CH447	CC0025	0	0.135241212737558	1	Priestia megaterium	Priestia megaterium
+177	C25	CH447	CC0025	0	0.0849455360376085	1	Priestia megaterium	Priestia megaterium
 178	C25	CH450	CC0025	0	0	0	Metabacillus indicus	Metabacillus indicus
-179	C25	CH90	CC0025	0	0.0998379202949215	1	Bacillus atrophaeus	Bacillus atrophaeus
-180	C25	CH99b	CC0025	0	0.293284815356258	1	Staphylococcus arlettae	Staphylococcus arlettae
-181	C26	CH111	CC0026	0	0.150057720761589	1	Bacillus thuringiensis	Bacillus thuringiensis
-182	C26	CH149a	CC0026	0	0.231582199242313	1	Micrococcus luteus	Micrococcus luteus
-183	C26	CH154a	CC0026	0	0.163731850478838	1	Staphylococcus shinii	Staphylococcus shinii
-184	C26	CH161d	CC0026	0	0.32443945823781	1	Bacillus infantis	Bacillus infantis
+179	C25	CH90	CC0025	0	0.0924144665626924	1	Bacillus atrophaeus	Bacillus atrophaeus
+180	C25	CH99b	CC0025	0	0.251193815154127	1	Staphylococcus arlettae	Staphylococcus arlettae
+181	C26	CH111	CC0026	0	0.090850441438627	1	Bacillus thuringiensis	Bacillus thuringiensis
+182	C26	CH149a	CC0026	0	0.414777305729932	1	Micrococcus luteus	Micrococcus luteus
+183	C26	CH154a	CC0026	0	0.166459111881121	1	Staphylococcus shinii	Staphylococcus shinii
+184	C26	CH161d	CC0026	0	0.190763530918167	1	Bacillus infantis	Bacillus infantis
 185	C26	CH23	CC0026	0	0	0	Bacillus altitudinis	Bacillus altitudinis
 186	C26	CH29	CC0026	0	0	0	Corynebacterium sp.	Corynebacterium sp.
 187	C26	CH447	CC0026	0	0	0	Priestia megaterium	Priestia megaterium
-188	C26	CH450	CC0026	0	0.00347950506479359	0	Metabacillus indicus	Contamination
-189	C26	CH90	CC0026	0	0.126709266214656	1	Bacillus atrophaeus	Bacillus atrophaeus
+188	C26	CH450	CC0026	0	0.00283564246349286	0	Metabacillus indicus	Contamination
+189	C26	CH90	CC0026	0	0.134313967568659	1	Bacillus atrophaeus	Bacillus atrophaeus
 190	C26	CH99b	CC0026	0	0	0	Staphylococcus arlettae	Staphylococcus arlettae
 191	C27	CH111	CC0027	0	0	0	Bacillus thuringiensis	Bacillus thuringiensis
-192	C27	CH149a	CC0027	0	0.252346289429108	1	Micrococcus luteus	Micrococcus luteus
+192	C27	CH149a	CC0027	0	0.387690917809435	1	Micrococcus luteus	Micrococcus luteus
 193	C27	CH154a	CC0027	0	0	0	Staphylococcus shinii	Staphylococcus shinii
-194	C27	CH161d	CC0027	0	0.308718277403898	1	Bacillus infantis	Bacillus infantis
-195	C27	CH23	CC0027	0	0.129362572296235	1	Bacillus altitudinis	Bacillus altitudinis
+194	C27	CH161d	CC0027	0	0.155705129075943	1	Bacillus infantis	Bacillus infantis
+195	C27	CH23	CC0027	0	0.248732136460972	1	Bacillus altitudinis	Bacillus altitudinis
 196	C27	CH29	CC0027	0	0	0	Corynebacterium sp.	Corynebacterium sp.
-197	C27	CH447	CC0027	0	0.104030276671397	1	Priestia megaterium	Priestia megaterium
-198	C27	CH450	CC0027	0	0.205542584199362	1	Metabacillus indicus	Metabacillus indicus
+197	C27	CH447	CC0027	0	0.0641857347378655	1	Priestia megaterium	Priestia megaterium
+198	C27	CH450	CC0027	0	0.143686081915783	1	Metabacillus indicus	Metabacillus indicus
 199	C27	CH90	CC0027	0	0	0	Bacillus atrophaeus	Bacillus atrophaeus
 200	C27	CH99b	CC0027	0	0	0	Staphylococcus arlettae	Staphylococcus arlettae
 201	C28	CH111	CC0028	0	0	0	Bacillus thuringiensis	Bacillus thuringiensis
 202	C28	CH149a	CC0028	0	0	0	Micrococcus luteus	Micrococcus luteus
 203	C28	CH154a	CC0028	0	0	0	Staphylococcus shinii	Staphylococcus shinii
-204	C28	CH161d	CC0028	0	0.346742150389866	1	Bacillus infantis	Bacillus infantis
+204	C28	CH161d	CC0028	0	0.153275944437009	1	Bacillus infantis	Bacillus infantis
 205	C28	CH23	CC0028	0	0	0	Bacillus altitudinis	Bacillus altitudinis
-206	C28	CH29	CC0028	0	0.200893257252114	1	Corynebacterium sp.	Corynebacterium sp.
-207	C28	CH447	CC0028	0	0.12395064678995	1	Priestia megaterium	Priestia megaterium
-208	C28	CH450	CC0028	0	0.189286887939533	1	Metabacillus indicus	Metabacillus indicus
-209	C28	CH90	CC0028	0	0.139127057628536	1	Bacillus atrophaeus	Bacillus atrophaeus
+206	C28	CH29	CC0028	0	0.55284837260076	1	Corynebacterium sp.	Corynebacterium sp.
+207	C28	CH447	CC0028	0	0.0670277045595382	1	Priestia megaterium	Priestia megaterium
+208	C28	CH450	CC0028	0	0.115973885333481	1	Metabacillus indicus	Metabacillus indicus
+209	C28	CH90	CC0028	0	0.110874093069212	1	Bacillus atrophaeus	Bacillus atrophaeus
 210	C28	CH99b	CC0028	0	0	0	Staphylococcus arlettae	Staphylococcus arlettae
-211	C29	CH111	CC0029	0	1.9848752505905e-05	0	Bacillus thuringiensis	Contamination
-212	C29	CH149a	CC0029	0	0.214168039538715	1	Micrococcus luteus	Micrococcus luteus
-213	C29	CH154a	CC0029	0	1.9848752505905e-05	0	Staphylococcus shinii	Contamination
-214	C29	CH161d	CC0029	0	1.9848752505905e-05	0	Bacillus infantis	Contamination
-215	C29	CH23	CC0029	0	1.9848752505905e-05	0	Bacillus altitudinis	Contamination
+211	C29	CH111	CC0029	0	1.10102409154764e-05	0	Bacillus thuringiensis	Contamination
+212	C29	CH149a	CC0029	0	0.351446629497837	1	Micrococcus luteus	Micrococcus luteus
+213	C29	CH154a	CC0029	0	1.84885362291389e-05	0	Staphylococcus shinii	Contamination
+214	C29	CH161d	CC0029	0	1.06927597867354e-05	0	Bacillus infantis	Contamination
+215	C29	CH23	CC0029	0	4.07635962538722e-05	0	Bacillus altitudinis	Contamination
 216	C29	CH29	CC0029	0	0	0	Corynebacterium sp.	Corynebacterium sp.
-217	C29	CH447	CC0029	0	0.163930846946269	1	Priestia megaterium	Priestia megaterium
-218	C29	CH450	CC0029	0	0.19650264980846	1	Metabacillus indicus	Metabacillus indicus
-219	C29	CH90	CC0029	0	0.158631230027193	1	Bacillus atrophaeus	Bacillus atrophaeus
-220	C29	CH99b	CC0029	0	0.26668783866934	1	Staphylococcus arlettae	Staphylococcus arlettae
+217	C29	CH447	CC0029	0	0.108032757998783	1	Priestia megaterium	Priestia megaterium
+218	C29	CH450	CC0029	0	0.146722702767801	1	Metabacillus indicus	Metabacillus indicus
+219	C29	CH90	CC0029	0	0.154062309208166	1	Bacillus atrophaeus	Bacillus atrophaeus
+220	C29	CH99b	CC0029	0	0.239654645394228	1	Staphylococcus arlettae	Staphylococcus arlettae
 221	C3	CH111	CC0003	0	0	0	Bacillus thuringiensis	Bacillus thuringiensis
 222	C3	CH149a	CC0003	0	0	0	Micrococcus luteus	Micrococcus luteus
-223	C3	CH154a	CC0003	0	0.238495801840672	1	Staphylococcus shinii	Staphylococcus shinii
+223	C3	CH154a	CC0003	0	0.14046276543026	1	Staphylococcus shinii	Staphylococcus shinii
 224	C3	CH161d	CC0003	0	0	0	Bacillus infantis	Bacillus infantis
-225	C3	CH23	CC0003	0	0.0869119860940822	1	Bacillus altitudinis	Bacillus altitudinis
-226	C3	CH29	CC0003	0	0.245898840656186	1	Corynebacterium sp.	Corynebacterium sp.
-227	C3	CH447	CC0003	0	0.120993900640976	1	Priestia megaterium	Priestia megaterium
+225	C3	CH23	CC0003	0	0.112857418781681	1	Bacillus altitudinis	Bacillus altitudinis
+226	C3	CH29	CC0003	0	0.521431845518754	1	Corynebacterium sp.	Corynebacterium sp.
+227	C3	CH447	CC0003	0	0.0504161203361705	1	Priestia megaterium	Priestia megaterium
 228	C3	CH450	CC0003	0	0	0	Metabacillus indicus	Metabacillus indicus
 229	C3	CH90	CC0003	0	0	0	Bacillus atrophaeus	Bacillus atrophaeus
-230	C3	CH99b	CC0003	0	0.307699470768085	1	Staphylococcus arlettae	Staphylococcus arlettae
-231	C30	CH111	CC0030	0	0.134961909313243	1	Bacillus thuringiensis	Bacillus thuringiensis
-232	C30	CH149a	CC0030	0	0.215542686869255	1	Micrococcus luteus	Micrococcus luteus
+230	C3	CH99b	CC0003	0	0.174831849933135	1	Staphylococcus arlettae	Staphylococcus arlettae
+231	C30	CH111	CC0030	0	0.085710347796083	1	Bacillus thuringiensis	Bacillus thuringiensis
+232	C30	CH149a	CC0030	0	0.404945383397842	1	Micrococcus luteus	Micrococcus luteus
 233	C30	CH154a	CC0030	0	0	0	Staphylococcus shinii	Staphylococcus shinii
-234	C30	CH161d	CC0030	0	0.337025271975937	1	Bacillus infantis	Bacillus infantis
+234	C30	CH161d	CC0030	0	0.207863148005536	1	Bacillus infantis	Bacillus infantis
 235	C30	CH23	CC0030	0	0	0	Bacillus altitudinis	Bacillus altitudinis
 236	C30	CH29	CC0030	0	0	0	Corynebacterium sp.	Corynebacterium sp.
 237	C30	CH447	CC0030	0	0	0	Priestia megaterium	Priestia megaterium
-238	C30	CH450	CC0030	0	0.178773226885559	1	Metabacillus indicus	Metabacillus indicus
-239	C30	CH90	CC0030	0	0.133696904956006	1	Bacillus atrophaeus	Bacillus atrophaeus
+238	C30	CH450	CC0030	0	0.152823388564228	1	Metabacillus indicus	Metabacillus indicus
+239	C30	CH90	CC0030	0	0.148657732236311	1	Bacillus atrophaeus	Bacillus atrophaeus
 240	C30	CH99b	CC0030	0	0	0	Staphylococcus arlettae	Staphylococcus arlettae
 241	C31	CH111	CC0031	0	0	0	Bacillus thuringiensis	Bacillus thuringiensis
-242	C31	CH149a	CC0031	0	0.219957789209867	1	Micrococcus luteus	Micrococcus luteus
-243	C31	CH154a	CC0031	0	0.173710592270149	1	Staphylococcus shinii	Staphylococcus shinii
-244	C31	CH161d	CC0031	0	0.316092863738293	1	Bacillus infantis	Bacillus infantis
+242	C31	CH149a	CC0031	0	0.388772760278983	1	Micrococcus luteus	Micrococcus luteus
+243	C31	CH154a	CC0031	0	0.1742799288051	1	Staphylococcus shinii	Staphylococcus shinii
+244	C31	CH161d	CC0031	0	0.18341001474689	1	Bacillus infantis	Bacillus infantis
 245	C31	CH23	CC0031	0	0	0	Bacillus altitudinis	Bacillus altitudinis
 246	C31	CH29	CC0031	0	0	0	Corynebacterium sp.	Corynebacterium sp.
-247	C31	CH447	CC0031	0	0.147012267510882	1	Priestia megaterium	Priestia megaterium
-248	C31	CH450	CC0031	0	0.00263817438332674	0	Metabacillus indicus	Contamination
-249	C31	CH90	CC0031	0	0.140575122015565	1	Bacillus atrophaeus	Bacillus atrophaeus
-250	C31	CH99b	CC0031	0	1.31908719166337e-05	0	Staphylococcus arlettae	Contamination
+247	C31	CH447	CC0031	0	0.104351841554964	1	Priestia megaterium	Priestia megaterium
+248	C31	CH450	CC0031	0	0.00212170093180643	0	Metabacillus indicus	Contamination
+249	C31	CH90	CC0031	0	0.147050986122358	1	Bacillus atrophaeus	Bacillus atrophaeus
+250	C31	CH99b	CC0031	0	1.27675598987941e-05	0	Staphylococcus arlettae	Contamination
 251	C32	CH111	CC0032	0	0	0	Bacillus thuringiensis	Bacillus thuringiensis
-252	C32	CH149a	CC0032	0	0.214172640382318	1	Micrococcus luteus	Micrococcus luteus
+252	C32	CH149a	CC0032	0	0.392763410434091	1	Micrococcus luteus	Micrococcus luteus
 253	C32	CH154a	CC0032	0	0	0	Staphylococcus shinii	Staphylococcus shinii
-254	C32	CH161d	CC0032	0	0.305376344086021	1	Bacillus infantis	Bacillus infantis
+254	C32	CH161d	CC0032	0	0.183846046747824	1	Bacillus infantis	Bacillus infantis
 255	C32	CH23	CC0032	0	0	0	Bacillus altitudinis	Bacillus altitudinis
 256	C32	CH29	CC0032	0	0	0	Corynebacterium sp.	Corynebacterium sp.
-257	C32	CH447	CC0032	0	0.12444743130227	1	Priestia megaterium	Priestia megaterium
-258	C32	CH450	CC0032	0	0.217801672640382	1	Metabacillus indicus	Metabacillus indicus
-259	C32	CH90	CC0032	0	0.138201911589008	1	Bacillus atrophaeus	Bacillus atrophaeus
+257	C32	CH447	CC0032	0	0.0916522282182626	1	Priestia megaterium	Priestia megaterium
+258	C32	CH450	CC0032	0	0.181740796987678	1	Metabacillus indicus	Metabacillus indicus
+259	C32	CH90	CC0032	0	0.149997517612145	1	Bacillus atrophaeus	Bacillus atrophaeus
 260	C32	CH99b	CC0032	0	0	0	Staphylococcus arlettae	Staphylococcus arlettae
-261	C4	CH111	CC0004	0	0.23707394922403	1	Bacillus thuringiensis	Bacillus thuringiensis
+261	C4	CH111	CC0004	0	0.100071362501944	1	Bacillus thuringiensis	Bacillus thuringiensis
 262	C4	CH149a	CC0004	0	0	0	Micrococcus luteus	Micrococcus luteus
-263	C4	CH154a	CC0004	0	0.163694692787467	1	Staphylococcus shinii	Staphylococcus shinii
-264	C4	CH161d	CC0004	0	0.286205155764001	1	Bacillus infantis	Bacillus infantis
-265	C4	CH23	CC0004	0	0.117527317732506	1	Bacillus altitudinis	Bacillus altitudinis
-266	C4	CH29	CC0004	0	0.187421629455925	1	Corynebacterium sp.	Corynebacterium sp.
+263	C4	CH154a	CC0004	0	0.116028929261314	1	Staphylococcus shinii	Staphylococcus shinii
+264	C4	CH161d	CC0004	0	0.117326582349077	1	Bacillus infantis	Bacillus infantis
+265	C4	CH23	CC0004	0	0.183670950160755	1	Bacillus altitudinis	Bacillus altitudinis
+266	C4	CH29	CC0004	0	0.478312784550377	1	Corynebacterium sp.	Corynebacterium sp.
 267	C4	CH447	CC0004	0	0	0	Priestia megaterium	Priestia megaterium
-268	C4	CH450	CC0004	0	0.00807725503607081	0	Metabacillus indicus	Contamination
+268	C4	CH450	CC0004	0	0.00458939117653356	0	Metabacillus indicus	Contamination
 269	C4	CH90	CC0004	0	0	0	Bacillus atrophaeus	Bacillus atrophaeus
 270	C4	CH99b	CC0004	0	0	0	Staphylococcus arlettae	Staphylococcus arlettae
-271	C5	CH111	CC0005	0	0.201000517509056	1	Bacillus thuringiensis	Bacillus thuringiensis
-272	C5	CH149a	CC0005	0	0.183094704157323	1	Micrococcus luteus	Micrococcus luteus
-273	C5	CH154a	CC0005	0	0.231809556667242	1	Staphylococcus shinii	Staphylococcus shinii
+271	C5	CH111	CC0005	0	0.10280929765187	1	Bacillus thuringiensis	Bacillus thuringiensis
+272	C5	CH149a	CC0005	0	0.277046147655325	1	Micrococcus luteus	Micrococcus luteus
+273	C5	CH154a	CC0005	0	0.199100458340713	1	Staphylococcus shinii	Staphylococcus shinii
 274	C5	CH161d	CC0005	0	0	0	Bacillus infantis	Bacillus infantis
-275	C5	CH23	CC0005	0	0.0964981887183026	1	Bacillus altitudinis	Bacillus altitudinis
+275	C5	CH23	CC0005	0	0.182738496706092	1	Bacillus altitudinis	Bacillus altitudinis
 276	C5	CH29	CC0005	0	0	0	Corynebacterium sp.	Corynebacterium sp.
 277	C5	CH447	CC0005	0	0	0	Priestia megaterium	Priestia megaterium
-278	C5	CH450	CC0005	0	1.72503018802829e-05	0	Metabacillus indicus	Contamination
+278	C5	CH450	CC0005	0	1.18767391551786e-05	0	Metabacillus indicus	Contamination
 279	C5	CH90	CC0005	0	0	0	Bacillus atrophaeus	Bacillus atrophaeus
-280	C5	CH99b	CC0005	0	0.287579782646196	1	Staphylococcus arlettae	Staphylococcus arlettae
-281	C6	CH111	CC0006	0	0.206341226078495	1	Bacillus thuringiensis	Bacillus thuringiensis
+280	C5	CH99b	CC0005	0	0.238293722906846	1	Staphylococcus arlettae	Staphylococcus arlettae
+281	C6	CH111	CC0006	0	0.0822280938212195	1	Bacillus thuringiensis	Bacillus thuringiensis
 282	C6	CH149a	CC0006	0	0	0	Micrococcus luteus	Micrococcus luteus
-283	C6	CH154a	CC0006	0	0.212568926370418	1	Staphylococcus shinii	Staphylococcus shinii
+283	C6	CH154a	CC0006	0	0.142245881756518	1	Staphylococcus shinii	Staphylococcus shinii
 284	C6	CH161d	CC0006	0	0	0	Bacillus infantis	Bacillus infantis
 285	C6	CH23	CC0006	0	0	0	Bacillus altitudinis	Bacillus altitudinis
-286	C6	CH29	CC0006	0	0.224359390204346	1	Corynebacterium sp.	Corynebacterium sp.
+286	C6	CH29	CC0006	0	0.540561073072961	1	Corynebacterium sp.	Corynebacterium sp.
 287	C6	CH447	CC0006	0	0	0	Priestia megaterium	Priestia megaterium
 288	C6	CH450	CC0006	0	0	0	Metabacillus indicus	Metabacillus indicus
-289	C6	CH90	CC0006	0	0.0894907557573792	1	Bacillus atrophaeus	Bacillus atrophaeus
-290	C6	CH99b	CC0006	0	0.267239701589361	1	Staphylococcus arlettae	Staphylococcus arlettae
+289	C6	CH90	CC0006	0	0.0624390803351005	1	Bacillus atrophaeus	Bacillus atrophaeus
+290	C6	CH99b	CC0006	0	0.172525871014201	1	Staphylococcus arlettae	Staphylococcus arlettae
 291	C7	CH111	CC0007	0	0	0	Bacillus thuringiensis	Bacillus thuringiensis
 292	C7	CH149a	CC0007	0	0	0	Micrococcus luteus	Micrococcus luteus
 293	C7	CH154a	CC0007	0	0	0	Staphylococcus shinii	Staphylococcus shinii
-294	C7	CH161d	CC0007	0	7.10681543600313e-05	0	Bacillus infantis	Contamination
-295	C7	CH23	CC0007	0	0.161093738895601	1	Bacillus altitudinis	Bacillus altitudinis
-296	C7	CH29	CC0007	0	0.237332101485324	1	Corynebacterium sp.	Corynebacterium sp.
-297	C7	CH447	CC0007	0	0.163900930992822	1	Priestia megaterium	Priestia megaterium
-298	C7	CH450	CC0007	0	0.184492928718641	1	Metabacillus indicus	Metabacillus indicus
+294	C7	CH161d	CC0007	0	2.39275379673897e-05	0	Bacillus infantis	Contamination
+295	C7	CH23	CC0007	0	0.206768472479391	1	Bacillus altitudinis	Bacillus altitudinis
+296	C7	CH29	CC0007	0	0.497453824763907	1	Corynebacterium sp.	Corynebacterium sp.
+297	C7	CH447	CC0007	0	0.0675060325355308	1	Priestia megaterium	Priestia megaterium
+298	C7	CH450	CC0007	0	0.0860944221694857	1	Metabacillus indicus	Metabacillus indicus
 299	C7	CH90	CC0007	0	0	0	Bacillus atrophaeus	Bacillus atrophaeus
-300	C7	CH99b	CC0007	0	0.253109231753251	1	Staphylococcus arlettae	Staphylococcus arlettae
-301	C8	CH111	CC0008	0	0.203750617401973	1	Bacillus thuringiensis	Bacillus thuringiensis
+300	C7	CH99b	CC0007	0	0.142153320513718	1	Staphylococcus arlettae	Staphylococcus arlettae
+301	C8	CH111	CC0008	0	0.0859214093534052	1	Bacillus thuringiensis	Bacillus thuringiensis
 302	C8	CH149a	CC0008	0	0	0	Micrococcus luteus	Micrococcus luteus
 303	C8	CH154a	CC0008	0	0	0	Staphylococcus shinii	Staphylococcus shinii
-304	C8	CH161d	CC0008	0	0.286617911827032	1	Bacillus infantis	Bacillus infantis
-305	C8	CH23	CC0008	0	0.14153243152813	1	Bacillus altitudinis	Bacillus altitudinis
-306	C8	CH29	CC0008	0	0.185061262208626	1	Corynebacterium sp.	Corynebacterium sp.
+304	C8	CH161d	CC0008	0	0.117381262117143	1	Bacillus infantis	Bacillus infantis
+305	C8	CH23	CC0008	0	0.220970397091808	1	Bacillus altitudinis	Bacillus altitudinis
+306	C8	CH29	CC0008	0	0.471828619053992	1	Corynebacterium sp.	Corynebacterium sp.
 307	C8	CH447	CC0008	0	0	0	Priestia megaterium	Priestia megaterium
-308	C8	CH450	CC0008	0	0.18303777703424	1	Metabacillus indicus	Metabacillus indicus
+308	C8	CH450	CC0008	0	0.103898312383651	1	Metabacillus indicus	Metabacillus indicus
 309	C8	CH90	CC0008	0	0	0	Bacillus atrophaeus	Bacillus atrophaeus
 310	C8	CH99b	CC0008	0	0	0	Staphylococcus arlettae	Staphylococcus arlettae
-311	C9	CH111	CC0009	0	0.193218469559986	1	Bacillus thuringiensis	Bacillus thuringiensis
-312	C9	CH149a	CC0009	0	0.133073747890172	1	Micrococcus luteus	Micrococcus luteus
+311	C9	CH111	CC0009	0	0.0975270768067374	1	Bacillus thuringiensis	Bacillus thuringiensis
+312	C9	CH149a	CC0009	0	0.198705585012087	1	Micrococcus luteus	Micrococcus luteus
 313	C9	CH154a	CC0009	0	0	0	Staphylococcus shinii	Staphylococcus shinii
-314	C9	CH161d	CC0009	0	0.000100269055298384	0	Bacillus infantis	Contamination
-315	C9	CH23	CC0009	0	0.174835809421949	1	Bacillus altitudinis	Bacillus altitudinis
+314	C9	CH161d	CC0009	0	4.91514666205427e-05	0	Bacillus infantis	Contamination
+315	C9	CH23	CC0009	0	0.326725196205783	1	Bacillus altitudinis	Bacillus altitudinis
 316	C9	CH29	CC0009	0	0	0	Corynebacterium sp.	Corynebacterium sp.
 317	C9	CH447	CC0009	0	0	0	Priestia megaterium	Priestia megaterium
-318	C9	CH450	CC0009	0	0.223132071057337	1	Metabacillus indicus	Metabacillus indicus
+318	C9	CH450	CC0009	0	0.151601628985669	1	Metabacillus indicus	Metabacillus indicus
 319	C9	CH90	CC0009	0	0	0	Bacillus atrophaeus	Bacillus atrophaeus
-320	C9	CH99b	CC0009	0	0.275639633015258	1	Staphylococcus arlettae	Staphylococcus arlettae
+320	C9	CH99b	CC0009	0	0.225391361523103	1	Staphylococcus arlettae	Staphylococcus arlettae
